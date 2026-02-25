@@ -1,0 +1,185 @@
+:root {
+    --border: #ddd;
+    --bg: #fff;
+    --panel-bg: #fafafa;
+    --color-texto: #555;
+    --color-texto-tenue: lightgray;
+    --gap: 16px;
+    --radius: 10px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.estilosBody {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--bg);
+    line-height: 1.5;
+    padding: 16px 24px;
+}
+
+header.estilosHeader {
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.estilosPlantillaBloques {
+    margin: 18px 0;
+}
+
+.estilosPlantillaBloques h2 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.estilosTextoParrafos {
+    color: var(--color-texto-tenue);
+    margin: 10px 0 0 0;
+}
+
+.estilosMiniTarjetas,
+.estilosPanel,
+.estilosSidebar,
+.estilosContenido,
+.estilosPagina > * {
+    border: 1px solid var(--border);
+    background-color: var(--panel-bg);
+    padding: 12px;
+    border-radius: var(--radius);
+}
+
+/* Botones */
+.estilosBotones {
+    border: 1px solid var(--border);
+    background-color: white;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.estilosBotonPeligro {
+    border-color: #c33;
+}
+
+/* FLEXBOX A: fila */
+.estilosBarraSuperior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+/* FLEXBOX B/C: tarjeta en columna con acciones abajo */
+.estilosTarjetaColumnaFlexbox {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 180px;
+}
+
+/* FLEXBOX D: Minitarjetas wrap */
+.estilosTarjetaColumnaFlexbox-acciones {
+    margin-top: auto;
+}
+
+.estilosTarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gap);
+}
+
+.estilosMiniTarjetas {
+    flex: 1 1 160px;
+}
+
+/* GRID: 2 columnas */
+.estilosGridDosColumnas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--gap);
+}
+
+/* GRID: 2 columnas (autofit/minmax) */
+.estilosAutofitMinmax {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: var(--gap);
+}
+
+/* Grid: sidebar + contenido */
+.estilosSidebarContenido {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: var(--gap);
+}
+
+.estilosContenido {
+    display: grid;
+    gap: var(--gap);
+}
+
+/* GRID 4: áreas (móvil) */
+.estilosPagina {
+    display: grid;
+    gap: var(--gap);
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "aside"
+        "footer";
+}
+
+.paginaHeader {
+    grid-area: header;
+}
+
+.paginaNav {
+    grid-area: nav;
+}
+
+.paginaMain {
+    grid-area: main;
+}
+
+.paginaAside {
+    grid-area: aside;
+}
+
+.paginaFooter {
+    grid-area: footer;
+}
+
+/* GRID 4: áreas (escritorio) */
+@media (min-width: 900px) {
+    .estilosPagina {
+        grid-template-columns: 220px 1fr 260px;
+        grid-template-areas:
+            "header header header"
+            "nav main aside"
+            "footer footer footer";
+    }
+}
+
+/* Media queries: grid-responsive 1/2/3 columnas */
+.gridResponsive {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap);
+}
+
+@media (min-width: 600px) {
+    .gridResponsive {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1000px) {
+    .gridResponsive {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

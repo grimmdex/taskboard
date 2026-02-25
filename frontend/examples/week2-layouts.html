@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Ejemplo estilos y layout</title>
+		<link rel="stylesheet" href="./week2-layouts.css" />
+	</head>
+	
+	<body class="estilosBody">
+		<header class="estilosHeader">
+			<h1>Ejemplos de estilos y layout</h1>
+			<p>
+				Esta página tiene como finalidad mostrar algunos de los estilos y la
+				dispoción de elemtos en un aplicativo web.
+			</p>
+		</header>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Flexbox A - Fila</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="estilosBarraSuperior">
+				<div class="estilosBarraSuperiorTitulo">Título corto</div>
+				<button class="estilosBotones">Botón</button>
+			</div>
+		</section>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Flexbox B/C - Tarjeta en columna + acciones al fondo</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="estilosTarjetaColumnaFlexbox">
+				<h3>Título Tarjeta</h3>
+				<p>
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+					voluptatum culpa dignissimos eos enim illum tenetur, libero
+					necessitatibus molestiae fuga maiores consequatur optio nesciunt
+					perferendis accusantium ducimus possimus deleniti consectetur.
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+					voluptatum culpa dignissimos eos enim illum tenetur, libero
+					necessitatibus molestiae fuga maiores consequatur optio nesciunt
+					perferendis accusantium ducimus possimus deleniti consectetur.
+				</p>
+				<div class=estilosTarjetaColumnaFlexbox-acciones"">
+					<button class="estilosBotones">Botón 1</button>
+					<button class="estilosBotones estilosBotonPeligro">Botón 2</button>
+				</div>
+			</div>
+		</section>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Flexbox D - Minitarjetas (wrap)</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="estilosTarjetas">
+				<div class="estilosMiniTarjetas">Tarjeta 1</div>
+				<div class="estilosMiniTarjetas">Tarjeta 2</div>
+				<div class="estilosMiniTarjetas">Tarjeta 3</div>
+				<div class="estilosMiniTarjetas">Tarjeta 4</div>
+				<div class="estilosMiniTarjetas">Tarjeta 5</div>
+			</div>
+		</section>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Grid 1 (2 columnas fijas)</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="estilosGridDosColumnas">
+				<div class="estilosPanel">Panel A</div>
+				<div class="estilosPanel">Panel B</div>
+				<div class="estilosPanel">Panel C</div>
+				<div class="estilosPanel">Panel D</div>
+			</div>
+		</section>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Grid 2 - autofit / minmax</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="estilosAutofitMinmax">
+				<div class="estilosPanel">Panel 1</div>
+				<div class="estilosPanel">Panel 2</div>
+				<div class="estilosPanel">Panel 3</div>
+				<div class="estilosPanel">Panel 4</div>
+				<div class="estilosPanel">Panel 5</div>
+				<div class="estilosPanel">Panel 6</div>
+			</div>
+		</section>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Grid 3 (sidebar + contenido)</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="estilosSidebarContenido">
+				<aside class="estilosSidebar">Sidebar</aside>
+				<main class="estilosContenido">
+					<div class="estilosPanel">Contenido</div>
+					<div class="estilosPanel">Más contenido</div>
+				</main>
+			</div>
+		</section>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Grid 4 (Areas + media query)</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="estilosPagina">
+				<header class="paginaHeader">Header</header>
+				<nav class="paginaNav">Nav</nav>
+				<main class="paginaMain">Main</main>
+				<aside class="paginaAside">Sidebar</aside>
+				<footer class="paginaFooter">Footer</footer>
+			</div>
+			<p class="estilosTextoParrafos">
+				Cambia el ancho de la ventana: en móvil es una columna, en
+				escritorio se reorganiza.
+			</p>
+		</section>
+		
+		<!-- Plantilla de bloque -->
+		<section class="estilosPlantillaBloques">
+			<h2>Bloque final (Media Queries 1 / 2 / 3 columnas)</h2>
+			<!-- contenedor para cambiar el layout del contenido del bloque -->
+			<div class="gridResponsive">
+				<div class="panel">Item 1</div>
+				<div class="panel">Item 2</div>
+				<div class="panel">Item 3</div>
+				<div class="panel">Item 4</div>
+				<div class="panel">Item 5</div>
+				<div class="panel">Item 6</div>
+			</div>
+			<p class="estilosTextoParrafos">
+				Menos de 600px: 1 columna. Desde 600px: 2 columnas.
+				Desde 1000px: 3 columnas.
+			</p>
+		</section>
+	
+	
+	</body>
+</html>

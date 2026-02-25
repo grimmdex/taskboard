@@ -1,0 +1,22 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 24px;
+	line-height: 1.5;
+}
+
+.app-header {
+	border-bottom: 1px solid #ddd;
+	padding-bottom: 12px;
+	margin-bottom: 16px;
+}
+
+.panel {
+	margin-bottom: 16px;
+}
+
+.app-footer {
+	border-top: 1px solid #ddd;
+	margin-top: 20px;
+	padding-top: 12px;
+	color: #555;
+}
